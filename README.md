@@ -1,24 +1,7 @@
-Score: 0
-Grade: F
-Result: not passed
-Comment: You failed
+| ქულა | მოსალოდნელი შეფასება | რა დაბეჭდა პროგრამამ | კომენტარი
 |---|---|---|
-Score: 50
-Grade: F
-Result: not passed
-Comment: You failed
-|---|---|---|
-Score: 51
-Grade: E
-Result: passed
-Comment: You passed
-|---|---|---|
-Score: 91
-Grade: A
-Result: passed
-Comment: Excellent!
-|---|---|---|
-Score: 100
-Grade: A
-Result: passed
-Comment: Excellent!
+| 0 | F | not passed | You failed
+| 50 | F | not passed | You failed
+| 51 | E | passed | You passed
+| 91 | A | passed |Excellent!
+| 100 | A | passed |Excellent!
