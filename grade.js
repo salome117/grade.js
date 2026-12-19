@@ -35,7 +35,7 @@ switch (letter) {
     comment = "Very good!";
     break;
   case "c":
-    commentmment = "Good job!";
+    comment= "Good job!";
     break;
   case "D":
    comment = "Not bad";
